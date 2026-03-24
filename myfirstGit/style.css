@@ -1,0 +1,140 @@
+body {
+    margin:0;
+    padding:0;
+    background:#fb9da7;
+}
+.cherry{
+    background-color:red;
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    margin-bottom:-54px;
+    position:relative;
+    border-bottom:solid 10px pink;
+}
+.cream{
+    height:90px;
+    width:130px;
+    background-color:pink;
+    border-radius:70px 70px 20px 20px;
+    margin-bottom:-33px;
+}
+.cream1{
+    display:inline-block;
+}
+.cream2{
+    display:inline-block;
+    margin-left:-26px;
+}
+.cone{
+    height:0;
+    width:0;
+    border-left:100px solid transparent ;
+    border-right:100px solid transparent ;
+    border-top:220px solid #cda26f;
+    margin-top:20px;
+}
+.ice-cream-con{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    width:100vw;
+}
+.deco{
+    height:60px;
+    width:24px;
+    background-color:pink;
+    display:inline-block;
+    border-radius:0 0 130% 130%;
+    margin-bottom:-110px;
+    animation:animate 8s linear 1;
+}
+.deco2{
+    height:60px;
+    width:60px;
+    background-color:pink;
+    display:inline-block;
+    border-radius:0 0 100% 100%;
+    margin-bottom:-90px;
+}
+.eyes1{
+    height:30px;
+    width:30px;
+    border-radius:100%;
+    background-color:#000;
+    display:inline-block;
+    position:relative;
+    margin-bottom:-100px;
+}
+.eyes2{
+    height:30px;
+    width:30px;
+    border-radius:100%;
+    background-color:#000;
+    display:inline-block;
+    position:relative;
+    margin-bottom:-100px;
+    margin-left:40px;
+}
+
+.eyes1::before{
+    content:'';
+    position:absolute;
+    height:14px;
+    width:14px;
+    background-color:#fff;
+    border-radius:100%;
+    left:5px;
+    top:2px;
+}
+.eyes2::before{
+    content:'';
+    position:absolute;
+    height:14px;
+    width:14px;
+    background-color:#fff;
+    border-radius:100%;
+    left:5px;
+    top:2px;
+}
+audio{
+    display:none;
+}
+@keyframes animate{
+    from{
+        margin-bottom:-80px;
+    }
+    to{
+        margin-bottom:-110px;
+    }
+}
+.ice-cream-con{
+    animation:moves 2s alternate infinite;
+    flex-direction:column;
+}
+@keyframes moves{
+    from{
+        margin-top:-15px;
+    }
+    to{
+        margin-top:15px;
+        }
+}
+.follow{
+    margin-top:30px;
+    color:#fff;
+    font-weight:bolder;
+    font-size:larger;
+    height:60px;
+    width:200px;
+    background-color:pink;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+a{
+    text-decoration:none;
+    color:#fff;
+    -webkit-tap-highlight-color:transparent;
+}
